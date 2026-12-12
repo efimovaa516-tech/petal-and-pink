@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default function NotFoundPage(){return <div className="container" style={{textAlign:'center',padding:'90px 20px'}}><div style={{fontSize:76,fontWeight:900,color:'#2457e6'}}>404</div><h1>Страница не найдена</h1><p className="muted">Возможно, адрес был введён неверно.</p><Link className="btn" to="/">На главную</Link></div>}

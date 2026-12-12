@@ -1,0 +1,2 @@
+export const formatPrice=value=>new Intl.NumberFormat('ru-RU',{style:'currency',currency:'RUB',maximumFractionDigits:0}).format(value);
+export function calculateCart(items){const subtotal=items.reduce((sum,item)=>sum+item.price*item.quantity,0);const discount=subtotal>=10000?Math.round(subtotal*.05):0;const taxable=subtotal-discount;const vat=Math.round(taxable*.12);return {subtotal,discount,vat,total:taxable+vat};}
