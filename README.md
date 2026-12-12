@@ -46,7 +46,7 @@ npm run build
 ## Данные
 Используется асинхронный mock-API (`src/api/client.js`), поэтому API-ключ не нужен. Корзина сохраняется в `localStorage` под ключом `north-shop-cart-v1`. Для сброса корзины удалите этот ключ в DevTools → Application → Local Storage.
 
-## Контрольные вопросы — где показывать код
+## Контрольные вопросы 
 В исходниках добавлены комментарии `Контрольный вопрос N`:
 1. `src/pages/HomePage.jsx` — AbortController, AbortSignal и cleanup useEffect (отмена устаревшего запроса).
 2. `src/hooks/useDebounce.js` — задержка 300 мс и clearTimeout.
